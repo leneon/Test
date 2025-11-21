@@ -1,0 +1,30 @@
+# Node modules
+frontend/node_modules/
+
+# Build output
+frontend/build/
+
+# Environment files
+*.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHP cache
+backend/api/*.cache
+backend/config/*.cache
+
+# IDE files
+.vscode/
+.idea/
+
+# Misc
+*.bak
+*.tmp
+
+# Database dumps
+*.sql
